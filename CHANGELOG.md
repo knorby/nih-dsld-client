@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.3
+
+### Patch Changes
+
+- 59ff5bf: Refresh development dependencies to clear the `semver` audit advisory, update
+  GitHub Actions pins, and bump pre-commit hook revisions.
+
 ## 0.1.2
 
 ### Patch Changes
